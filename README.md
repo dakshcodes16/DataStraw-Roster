@@ -1,7 +1,7 @@
 
 # Smart Roster Management System
 
-A browser-based workforce scheduling application developed for the Datastraw AI + Tech Internship Assessment. It automates monthly roster planning, validates staffing requirements, identifies coverage gaps, and assists operations managers in resolving scheduling conflicts.
+A browser-based workforce scheduling application. It automates monthly roster planning, validates staffing requirements, identifies coverage gaps, and assists operations managers in resolving scheduling conflicts.
 
 ## Live Demo
 
