@@ -180,7 +180,6 @@ I would expand scheduling tests, improve shift-level availability and overlap va
 3. Resolve the affected Cocoa&Co process coverage.
 4. Approve backup recommendations and publish the roster.
 5. Add another employee leave and observe the updated coverage.
-6. Review the roster using different filters and export it as CSV.
 
 ## Author
 
@@ -189,6 +188,6 @@ I would expand scheduling tests, improve shift-level availability and overlap va
 Final-year B.Tech — Electronics and Computer Science Engineering
 
 - [GitHub](https://github.com/dakshcodes16)
-- [LinkedIn](YOUR_LINKEDIN_PROFILE_URL)
+- [LinkedIn](https://linkedin.com/in/dakshmehta1610/)
 
 Developed as part of the Datastraw AI + Tech Internship Assessment.
