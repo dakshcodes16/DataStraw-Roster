@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Smart Roster Manager</title>
+<meta name="claude:search" content="A monthly roster planner for support teams. Manage employees, brands, processes and pods, generate schedules, and find coverage gaps.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f5;--card:#fff;--ink:#14283c;--line:#c5d0da;--acc:#0b6e75;--bad:#f6b8b0;--warn:#f7dc8c;--off:#dbe3ea;--lv:#cdbdf0;--cv:#a9dfc8;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1a24;--card:#172633;--ink:#e3edf5;--line:#34495c;--acc:#5cc8cf;--bad:#8c352d;--warn:#755c12;--off:#263a4b;--lv:#4d3b7d;--cv:#1e5e48;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1a24;--card:#172633;--ink:#e3edf5;--line:#34495c;--acc:#5cc8cf;--bad:#8c352d;--warn:#755c12;--off:#263a4b;--lv:#4d3b7d;--cv:#1e5e48;color-scheme:dark}
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px 'IBM Plex Sans',sans-serif}
+main{padding:12px}h1{margin:0 0 8px;font-size:22px}
+button,input,select,textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:4px 8px}
+button{cursor:pointer}button.on{background:var(--acc);color:var(--bg)}
+nav,.bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;align-items:center}
+.x{overflow:auto;max-height:70vh;background:var(--card)}
+table{border-collapse:collapse;white-space:nowrap}td,th{border:1px solid var(--line);padding:3px 6px;text-align:center}
+th{position:sticky;top:0;background:var(--card);z-index:1}td:first-child{position:sticky;left:0;background:var(--card);text-align:left}
+.O,.H{background:var(--off)}.L{background:var(--lv)}.C{background:var(--cv)}.bad{background:var(--bad)}.warn{background:var(--warn)}
+li{margin:6px 0}input[size]{max-width:100%}
+main{max-width:1200px;margin:auto;padding:20px}button,input,select{padding:7px 11px;border-radius:8px}
+#gen,#pub{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+nav{border-bottom:1px solid var(--line);padding-bottom:8px;margin-top:14px}nav button{border:0;background:none}nav button.on{background:var(--acc)}
+.cards{display:flex;gap:10px;flex-wrap:wrap}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;min-width:130px}.card b{display:block;font-size:22px}
+.x{border-radius:10px;border:1px solid var(--line)}td,th{padding:6px 9px}.W{background:var(--cv)}.L,.C{background:var(--lv)}
+summary{cursor:pointer;font-size:17px;font-weight:600;margin:14px 0 8px}
+main{max-width:1000px}h2{font-size:17px;margin:0 0 10px}section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:14px 0}
+.card{margin:8px 0}.card b{font-size:15px}.card.bad,.card.warn{background:var(--card);border-left:5px solid var(--bad)}.card.warn{border-left-color:var(--warn)}
+.pill{display:inline-block;padding:4px 12px;border:1px solid var(--line);border-radius:20px;margin:2px}.go{background:var(--acc);color:var(--bg)}button:disabled{opacity:.4}
+label{display:inline-block;margin:0 12px 10px 0}label>input,label>select{display:block}
+.card.cover{border-left:5px solid var(--acc)}
+</style></head><body><main>
+<div class="bar"><h1>Smart Roster Manager</h1><input type="month" id="month" value="2027-01" aria-label="Month"></div><div id="status"></div><nav id="tabs"></nav><div id="view"></div>
+</main><script src="scheduler.js"></script>
+<script src="ui.js"></script>
+<script src="cloud.js"></script></body></html>
