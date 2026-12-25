@@ -74,3 +74,8 @@ box.querySelector('#login').addEventListener('click', async (ev) => {
     msg.textContent = e.message;
   }
 });
+
+// Centred sign-in card
+box.style.cssText = 'box-sizing:border-box;width:calc(100% - 32px);max-width:360px;margin:20vh auto;padding:28px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.2)';
+box.querySelector('h2').style.cssText = 'font-size:22px;margin-bottom:18px';
+box.querySelector('.bar').style.cssText = 'flex-direction:column;align-items:stretch;gap:12px';
